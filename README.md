@@ -8,7 +8,7 @@
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Location-Sirjan%2C%20Iran-2D0B22?style=for-the-badge&logo=googlemaps&logoColor=FF4081" alt="Location" />
+ 
   <img src="https://img.shields.io/badge/Role-Frontend%20developer-50133A?style=for-the-badge&logo=codecrafters&logoColor=FF4081" alt="Role" />
   <img src="https://img.shields.io/badge/Focus-Modern%20Frontend%20Architecture-8B1E5A?style=for-the-badge&logo=shopify&logoColor=white" alt="Focus" />
   <!-- <img src="https://img.shields.io/badge/Cloud-AWS%20%7C%20GCP-D81B60?style=for-the-badge&logo=icloud&logoColor=white" alt="Cloud" /> -->
